@@ -1,7 +1,7 @@
 ## Project Background
 
 The department of Computer engineering of the University of Peradeniya has multiple important locations such as laboratories, lecture rooms, conference rooms etc. Each one of those locations is dedicated to various types of work. So every location has details like people in charge, a set of available features, equipment and usages, seating arrangements, rules etc. Most of these details are recorded in the department archives and some are not documented at all. So when a visitor comes to the department due to some requirement, 
-He/she may have trouble finding the required room or may have trouble finding the details of a room/location. Currently, there’s no digitalized directory for this, so the people should have to find those details by asking somebody else. The information taken using that method may be unreliable sometimes. As the students of the department of computer engineers, we could develop a reliable digital solution to prevent these kinds of situations. For that, there are 2 approaches we can apply.
+He/she may have trouble finding the required room or may have trouble finding the details of a room/location. Currently, there’s no digitalized directory for this, so the people should have to find those details by asking somebody else. The information taken using that method may be unreliable sometimes. As the students of the department of computer engineering, we could develop a reliable digital solution to prevent these kinds of situations. For that, there are 2 approaches we can apply.
 1. Developing a 3D interactive map for the department
 2. Developing an AR guidance system for the department
 
